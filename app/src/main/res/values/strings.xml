@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Anti-Theft</string>
+
+    <!-- Your existing strings -->
+    <string name="status_active">Status: ACTIVE</string>
+    <string name="status_inactive">Status: INACTIVE</string>
+    <string name="start">START</string>
+    <string name="stop">STOP</string>
+    <string name="protect_your_device_from_theft">Protect your device from theft</string>
+    <string name="anti_theft_protection">Anti-Theft Protection</string>
+    <string name="pocket_removal_detection">Pocket Removal Detection</string>
+    <string name="alarm_when_phone_is_removed_from_pocket">Alarm when phone is removed from pocket</string>
+    <string name="charger_removal_detection">Charger Removal Detection</string>
+    <string name="alarm_when_charger_is_disconnected">Alarm when charger is disconnected</string>
+    <string name="motion_detection">Motion Detection</string>
+    <string name="alarm_when_phone_is_moved_or_shaken">Alarm when phone is moved or shaken</string>
+    <string name="to_stop_alarm_lock_and_unlock_your_phone_screen">To stop alarm, lock and unlock your phone screen</string>
+</resources>
